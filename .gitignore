@@ -1,0 +1,32 @@
+# Private data and generated artifacts
+_data/
+data/
+dataset/
+outputs/
+artifacts/
+checkpoints/
+*.parquet
+*.npy
+*.npz
+*.lmdb
+*.pkl
+*.pickle
+*.jsonl
+*.jsonl.bz2
+
+# Local Python environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Local/editor files
+.env
+.env.*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
